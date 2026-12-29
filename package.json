@@ -1,0 +1,17 @@
+{
+  "name": "tsabadze-javascript",
+  "version": "1.0.0",
+  "description": "QA Automation technical assessment for Andersen Lab using JavaScript.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NikaTsabadze/Tsabadze-JavaScript.git"
+  },
+  "author": "Nika Tsabadze",
+  "private": true
+}
