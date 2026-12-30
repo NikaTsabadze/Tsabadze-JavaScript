@@ -4,6 +4,8 @@ import { checkNumber, checkName, filterArray } from "./algorithms.js";
 
 const rl = readline.createInterface({ input, output });
 
+// First algorithm
+
 while (true) {
   const raw = await rl.question("Please enter a number: ");
   const number = Number(raw);
@@ -22,6 +24,8 @@ while (true) {
   break;
 }
 
+// Second algorithm
+
 while (true) {
   const name = (await rl.question("Please enter a name: ")).trim();
 
@@ -36,6 +40,7 @@ while (true) {
 }
 
 // Third algorithm
+
 while (true) {
   const raw = await rl.question("Please enter numbers separated by commas: ");
 
